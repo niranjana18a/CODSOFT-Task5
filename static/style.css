@@ -1,0 +1,21 @@
+body {
+    text-align: center;
+    background: #222;
+    color: white;
+    font-family: Arial;
+}
+
+textarea {
+    width: 300px;
+    height: 120px;
+    margin-top: 20px;
+    padding: 10px;
+    font-size: 16px;
+}
+
+button {
+    padding: 10px 20px;
+    margin-top: 15px;
+    cursor: pointer;
+    font-size: 16px;
+}
